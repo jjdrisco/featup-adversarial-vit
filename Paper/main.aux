@@ -1,0 +1,120 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyperFirstAtBeginDocument{\AtBeginDocument}
+\HyperFirstAtBeginDocument{\ifx\hyper@anchor\@undefined
+\global\let\oldcontentsline\contentsline
+\gdef\contentsline#1#2#3#4{\oldcontentsline{#1}{#2}{#3}}
+\global\let\oldnewlabel\newlabel
+\gdef\newlabel#1#2{\newlabelxx{#1}#2}
+\gdef\newlabelxx#1#2#3#4#5#6{\oldnewlabel{#1}{{#2}{#3}}}
+\AtEndDocument{\ifx\hyper@anchor\@undefined
+\let\contentsline\oldcontentsline
+\let\newlabel\oldnewlabel
+\fi}
+\fi}
+\global\let\hyper@last\relax 
+\gdef\HyperFirstAtBeginDocument#1{#1}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\citation{dosovitskiy2021image}
+\citation{goodfellow2015explaining}
+\citation{madry2018towards}
+\citation{naseer2021intriguing,bhojanapalli2021understanding}
+\citation{fu2024featup}
+\@writefile{toc}{\contentsline {section}{\numberline {1}Introduction}{1}{section.1}\protected@file@percent }
+\citation{szegedy2014intriguing}
+\citation{goodfellow2015explaining}
+\citation{kurakin2017adversarial}
+\citation{madry2018towards}
+\citation{carlini2017towards}
+\citation{madry2018towards}
+\citation{shafahi2019adversarial}
+\citation{wong2020fast}
+\citation{zhang2019theoretically}
+\citation{cohen2019certified}
+\citation{papernot2016distillation}
+\citation{athalye2018obfuscated}
+\citation{tramer2018ensemble}
+\citation{croce2020reliable}
+\citation{gowal2020uncovering}
+\citation{dosovitskiy2021image}
+\citation{naseer2021intriguing}
+\citation{bhojanapalli2021understanding}
+\citation{shao2022adversarial}
+\citation{mo2022adversarial}
+\citation{bai2021recent}
+\@writefile{toc}{\contentsline {section}{\numberline {2}Related Work}{2}{section.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1}Adversarial Attacks and Defenses}{2}{subsection.2.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2}Vision Transformers and Adversarial Robustness}{2}{subsection.2.2}\protected@file@percent }
+\citation{fu2024featup}
+\citation{dosovitskiy2021image}
+\citation{naseer2021intriguing}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Architecture overview of our FeatUp-enhanced Vision Transformer. (Left) Image patches are linearly embedded into tokens with positional encodings. (Middle) Transformer encoder processes tokens through multi-head self-attention and feed-forward layers. (Right) FeatUp module applies bottleneck feature enhancement to the CLS token before classification. During two-stage training, the ViT backbone (blue) is frozen in Stage 2 while FeatUp (orange) is trained adversarially.\relax }}{3}{figure.caption.1}\protected@file@percent }
+\providecommand*\caption@xref[2]{\@setref\relax\@undefined{#1}}
+\newlabel{fig:architecture}{{1}{3}{Architecture overview of our FeatUp-enhanced Vision Transformer. (Left) Image patches are linearly embedded into tokens with positional encodings. (Middle) Transformer encoder processes tokens through multi-head self-attention and feed-forward layers. (Right) FeatUp module applies bottleneck feature enhancement to the CLS token before classification. During two-stage training, the ViT backbone (blue) is frozen in Stage 2 while FeatUp (orange) is trained adversarially.\relax }{figure.caption.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.3}Feature Enhancement for Robustness}{3}{subsection.2.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {3}Methodology}{3}{section.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1}Model Architecture}{3}{subsection.3.1}\protected@file@percent }
+\citation{dosovitskiy2021image}
+\citation{vaswani2017attention}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.2}Theoretical Analysis: FeatUp Defense Mechanism}{5}{subsection.3.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.3}Training Strategies}{5}{subsection.3.3}\protected@file@percent }
+\citation{nicolae2018adversarial}
+\citation{goodfellow2015explaining}
+\citation{kurakin2017adversarial}
+\citation{madry2018towards}
+\citation{carlini2017towards}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.4}Evaluation}{6}{subsection.3.4}\protected@file@percent }
+\citation{howard2017imagenette}
+\@writefile{toc}{\contentsline {section}{\numberline {4}Experimental Setup}{7}{section.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.1}Implementation Details}{7}{subsection.4.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2}Evaluation Protocol}{7}{subsection.4.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {5}Results}{7}{section.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.1}Comprehensive Robustness Evaluation}{7}{subsection.5.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Adversarial robustness evaluation across training strategies on Imagenette. Clean accuracy and robust accuracy (\%) reported for FGSM and PGD attacks ($\epsilon =8/255$, L$_\infty $). Best results per metric in \textbf  {bold}.\relax }}{8}{table.caption.2}\protected@file@percent }
+\newlabel{tab:main_results}{{1}{8}{Adversarial robustness evaluation across training strategies on Imagenette. Clean accuracy and robust accuracy (\%) reported for FGSM and PGD attacks ($\epsilon =8/255$, L$_\infty $). Best results per metric in \textbf {bold}.\relax }{table.caption.2}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Extended attack evaluation including BIM and C\&W attacks. All attacks use $\epsilon =8/255$ for L$_\infty $ (FGSM, BIM, PGD) and $c=1.0$ for C\&W (L$_2$). Best results in \textbf  {bold}.\relax }}{8}{table.caption.3}\protected@file@percent }
+\newlabel{tab:extended_results}{{2}{8}{Extended attack evaluation including BIM and C\&W attacks. All attacks use $\epsilon =8/255$ for L$_\infty $ (FGSM, BIM, PGD) and $c=1.0$ for C\&W (L$_2$). Best results in \textbf {bold}.\relax }{table.caption.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.2}Attack-Specific Analysis}{8}{subsection.5.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Comprehensive robustness evaluation across all training configurations and attack types. The radar plot shows robustness accuracy percentages for FGSM, BIM, PGD, and C\&W attacks. Our Clean-then-Adv FeatUp approach (red) achieves the best balance, with strong FGSM (97.66\%) and BIM (92.34\%) robustness while maintaining high clean accuracy. Full adversarial training (purple) shows high PGD robustness (86.02\%) but suffers from catastrophic forgetting. Clean FeatUp (green) demonstrates the robustness gap without adversarial training.\relax }}{9}{figure.caption.4}\protected@file@percent }
+\newlabel{fig:comprehensive}{{2}{9}{Comprehensive robustness evaluation across all training configurations and attack types. The radar plot shows robustness accuracy percentages for FGSM, BIM, PGD, and C\&W attacks. Our Clean-then-Adv FeatUp approach (red) achieves the best balance, with strong FGSM (97.66\%) and BIM (92.34\%) robustness while maintaining high clean accuracy. Full adversarial training (purple) shows high PGD robustness (86.02\%) but suffers from catastrophic forgetting. Clean FeatUp (green) demonstrates the robustness gap without adversarial training.\relax }{figure.caption.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.3}Two-Stage Training Dynamics}{9}{subsection.5.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Radar plot comparing robustness across four attack types (FGSM, BIM, PGD, C\&W) for all five model configurations. Our Clean-then-Adv FeatUp approach (red pentagon) shows strong and balanced robustness across most attacks except PGD. Full adversarial training (purple) achieves the highest PGD robustness but at significant clean accuracy cost. Clean FeatUp (green) shows excellent FGSM robustness but poor PGD resistance. The plot demonstrates that our method achieves a favorable multi-attack robustness profile while maintaining high clean accuracy (98.78\%).\relax }}{10}{figure.caption.5}\protected@file@percent }
+\newlabel{fig:attack_radar}{{3}{10}{Radar plot comparing robustness across four attack types (FGSM, BIM, PGD, C\&W) for all five model configurations. Our Clean-then-Adv FeatUp approach (red pentagon) shows strong and balanced robustness across most attacks except PGD. Full adversarial training (purple) achieves the highest PGD robustness but at significant clean accuracy cost. Clean FeatUp (green) shows excellent FGSM robustness but poor PGD resistance. The plot demonstrates that our method achieves a favorable multi-attack robustness profile while maintaining high clean accuracy (98.78\%).\relax }{figure.caption.5}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Accuracy-robustness trade-off visualization. Each point represents a model configuration plotted as (Clean Accuracy, PGD Robustness). Our Clean-then-Adv FeatUp approach (red star) achieves near-Pareto optimal performance with 98.78\% clean accuracy and 39.14\% PGD robustness, substantially outperforming full adversarial training (87.13\%, 86.02\%) in clean accuracy while maintaining competitive robustness. The baseline (96.79\%, 11.95\%) and clean FeatUp (99.67\%, 10.78\%) show the clean accuracy ceiling but lack robustness. Gray dotted line indicates the Pareto frontier.\relax }}{11}{figure.caption.6}\protected@file@percent }
+\newlabel{fig:tradeoff}{{4}{11}{Accuracy-robustness trade-off visualization. Each point represents a model configuration plotted as (Clean Accuracy, PGD Robustness). Our Clean-then-Adv FeatUp approach (red star) achieves near-Pareto optimal performance with 98.78\% clean accuracy and 39.14\% PGD robustness, substantially outperforming full adversarial training (87.13\%, 86.02\%) in clean accuracy while maintaining competitive robustness. The baseline (96.79\%, 11.95\%) and clean FeatUp (99.67\%, 10.78\%) show the clean accuracy ceiling but lack robustness. Gray dotted line indicates the Pareto frontier.\relax }{figure.caption.6}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6}Ablation Studies}{11}{section.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.1}FeatUp Architecture Variants}{11}{subsection.6.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Cross-norm generalization analysis comparing robustness across L$_\infty $ (FGSM, BIM, PGD) and L$_2$ (C\&W) threat models. Our two-stage approach shows strong generalization from L$_\infty $ training to L$_2$ attacks, achieving 81.67\% C\&W robustness despite being trained only on PGD-7 L$_\infty $ attacks. This demonstrates that FeatUp learns broadly applicable robust features rather than overfitting to specific perturbation types. The heatmap shows robustness percentages with darker colors indicating higher robustness.\relax }}{12}{figure.caption.7}\protected@file@percent }
+\newlabel{fig:cross_norm}{{5}{12}{Cross-norm generalization analysis comparing robustness across L$_\infty $ (FGSM, BIM, PGD) and L$_2$ (C\&W) threat models. Our two-stage approach shows strong generalization from L$_\infty $ training to L$_2$ attacks, achieving 81.67\% C\&W robustness despite being trained only on PGD-7 L$_\infty $ attacks. This demonstrates that FeatUp learns broadly applicable robust features rather than overfitting to specific perturbation types. The heatmap shows robustness percentages with darker colors indicating higher robustness.\relax }{figure.caption.7}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.2}Training Strategy Ablation}{13}{subsection.6.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {7}Qualitative Analysis}{13}{section.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.1}Adversarial Example Characteristics}{13}{subsection.7.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces Performance heatmap showing clean accuracy and robustness across all model configurations and attack types. Each row represents a model configuration, and each column represents a metric (clean accuracy or robust accuracy for each attack). Darker blue indicates higher performance. Our Clean-then-Adv FeatUp approach (bottom row) shows strong performance across most metrics, achieving the best balance. Full adversarial training (third row) excels at PGD robustness but shows poor clean accuracy (light color), while clean-only configurations (first two rows) achieve high clean accuracy but lack robustness against PGD attacks.\relax }}{14}{figure.caption.8}\protected@file@percent }
+\newlabel{fig:performance_heatmap}{{6}{14}{Performance heatmap showing clean accuracy and robustness across all model configurations and attack types. Each row represents a model configuration, and each column represents a metric (clean accuracy or robust accuracy for each attack). Darker blue indicates higher performance. Our Clean-then-Adv FeatUp approach (bottom row) shows strong performance across most metrics, achieving the best balance. Full adversarial training (third row) excels at PGD robustness but shows poor clean accuracy (light color), while clean-only configurations (first two rows) achieve high clean accuracy but lack robustness against PGD attacks.\relax }{figure.caption.8}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.2}Attention Mechanism Analysis}{15}{subsection.7.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.3}Feature Space Geometry Analysis}{15}{subsection.7.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {8}Discussion}{16}{section.8}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.1}Mechanisms of Robustness Enhancement}{16}{subsection.8.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.2}Comparison to Alternative Defense Strategies}{17}{subsection.8.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.3}Practical Deployment Considerations}{18}{subsection.8.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.4}Limitations and Future Directions}{18}{subsection.8.4}\protected@file@percent }
+\bibstyle{plainnat}
+\bibdata{references}
+\@writefile{toc}{\contentsline {section}{\numberline {9}Conclusion}{19}{section.9}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {A}Appendix: Additional Experimental Details}{20}{appendix.A}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {A.1}Complete Hyperparameter Configuration}{20}{subsection.A.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Complete hyperparameter configuration for all training strategies.\relax }}{20}{table.caption.9}\protected@file@percent }
+\newlabel{tab:hyperparams}{{3}{20}{Complete hyperparameter configuration for all training strategies.\relax }{table.caption.9}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {A.2}Dataset Statistics}{20}{subsection.A.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {A.3}Computational Resources}{21}{subsection.A.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {A.4}Training Time Breakdown}{21}{subsection.A.4}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Training time breakdown for all model configurations.\relax }}{21}{table.caption.10}\protected@file@percent }
+\newlabel{tab:timing}{{4}{21}{Training time breakdown for all model configurations.\relax }{table.caption.10}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {A.5}Ablation Study Results Tables}{21}{subsection.A.5}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces Ablation study: FeatUp architecture variants. All models use two-stage training with 10 clean + 5 adversarial epochs.\relax }}{21}{table.caption.11}\protected@file@percent }
+\newlabel{tab:ablation_arch}{{5}{21}{Ablation study: FeatUp architecture variants. All models use two-stage training with 10 clean + 5 adversarial epochs.\relax }{table.caption.11}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {A.6}Reproducibility}{21}{subsection.A.6}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {6}{\ignorespaces Ablation study: Training strategy variants. All use FeatUp with 4$\times $ expansion and default hyperparameters.\relax }}{22}{table.caption.12}\protected@file@percent }
+\newlabel{tab:ablation_train}{{6}{22}{Ablation study: Training strategy variants. All use FeatUp with 4$\times $ expansion and default hyperparameters.\relax }{table.caption.12}{}}
+\gdef \@abspage@last{22}

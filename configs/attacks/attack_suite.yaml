@@ -1,0 +1,32 @@
+attacks:
+  fgsm:
+    eps: 0.03137255  # 8/255
+
+  bim:
+    eps: 0.03137255
+    alpha: 0.00784314  # 2/255
+    steps: 10
+
+  pgd:
+    eps: 0.03137255
+    alpha: 0.00784314  # 2/255
+    steps: 10
+    random_start: true
+
+  pim:
+    eps: 0.03137255
+    alpha: 0.00784314
+    steps: 10
+    momentum: 1.0
+
+  cw:
+    c: 1.0
+    kappa: 0
+    steps: 50
+    lr: 0.01
+
+  autoattack:
+    eps: 0.03137255
+    norm: Linf
+    version: standard
+    batch_size: 128

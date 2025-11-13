@@ -1,0 +1,19 @@
+name: vit_featup_adversarial
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pytorch>=2.1
+  - torchvision>=0.16
+  - numpy>=1.24
+  - matplotlib>=3.8
+  - pyyaml>=6.0
+  - pip
+  - pip:
+    - timm>=0.9.7
+    - datasets>=2.19
+    - torchattacks>=3.5.1
+    - tqdm>=4.66
+    - rich>=13.9

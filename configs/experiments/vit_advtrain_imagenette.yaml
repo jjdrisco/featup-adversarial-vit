@@ -1,0 +1,45 @@
+base_configs:
+  - ../data/imagenette.yaml
+  - ../model/vit_base.yaml
+  - ../attacks/attack_suite.yaml
+
+seed: 1337
+results_dir: results/vit_advtrain_imagenette
+
+# Baseline ViT WITH Adversarial Training (no FeatUP)
+model:
+  name: vit_base_patch16_224
+  num_classes: 10
+  pretrained: true
+  dropout: 0.0
+  checkpoint: null
+  featup:
+    enabled: false  # No FeatUP - testing adversarial training alone
+
+train:
+  enabled: true
+  epochs: 5
+  amp: true
+  optimizer:
+    name: adamw
+    lr: 0.0003
+    weight_decay: 0.05
+    betas: [0.9, 0.999]
+  scheduler:
+    name: cosine
+    t_max: 5
+    eta_min: 1.0e-6
+  # Adversarial training configuration
+  adversarial:
+    enabled: true
+    ratio: 1.0  # 100% adversarial examples (standard AT)
+    eps: 0.03137255  # 8/255 - match evaluation attack strength
+    alpha: 0.00784314  # 2/255
+    steps: 7  # Fewer steps during training (speed vs robustness trade-off)
+    random_start: true
+
+eval:
+  attacks_to_run:
+    - fgsm
+    - pgd
+  max_batches: 20
