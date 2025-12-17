@@ -150,19 +150,6 @@ def build_my_attack(model, config):
 
 Add new model architectures in `src/models/` following the existing patterns.
 
-## Citation
-
-If you find this work useful, please cite:
-
-```bibtex
-@misc{featup_adversarial_vit2025,
-  title={Enhancing Adversarial Robustness of Vision Transformers through Feature Upsampling},
-  author={Driscoll, John and Tenwolden, Ben and Yao, Derrick},
-  year={2025},
-  institution={UC San Diego}
-}
-```
-
 ## License
 
 This project is open source and available under the MIT License.
