@@ -65,9 +65,21 @@ Thumbs.db
 
 # Documents
 *.docx
-*.pdf
 
-# Keep important config files
+# LaTeX build artifacts
+*.aux
+*.out
+*.log
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.bbl
+*.blg
+*.toc
+*.lof
+*.lot
+
+# Keep important files
 !configs/
 !requirements.txt
 !environment.yml
